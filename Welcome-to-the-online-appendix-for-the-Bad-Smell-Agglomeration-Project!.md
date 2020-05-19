@@ -46,7 +46,7 @@ Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Ori
 Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Oriented Metrics in Practice. Springer-Verlag, Berlin, Heidelberg.
 
 # Downloading Ground Truth
-The Ground Truth can be viewed and downloaded [Here]()
+The Ground Truth can be viewed and downloaded [Here](https://github.com/badsmellagglomerationproject/BadSmellAgglomerationProject/blob/master/agglClassified.txt)
 
 # Cohen's d Results
 
