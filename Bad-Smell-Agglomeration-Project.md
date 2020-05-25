@@ -5,7 +5,7 @@ This wiki presents the online appendix for the work "On the Identification and E
 
 The first column of the table presents the system name and its respective version. The second column presents its total number of lines of code, and third and fourth columns presents the number of classes of the system and the number of the methods of the system, respectively. The fifth column presents the domain that the system belong, according with the classification of Tempero et al. The last column presents the total number of Bad Smell found in the system.
 
-![Systems Belonging to Ground Truth](https://github.com/badsmellagglomerationproject/BadSmellAgglomerationProject/blob/master/SystemTable.PNG)
+![Systems Belonging to Ground Truth](https://github.com/badsmellagglomerationproject/AggProject/blob/master/sistemasCerto.PNG)
 
 Ewan Tempero, Craig Anslow, Jens Dietrich, Ted Han, Jing Li, Markus Lumpe, Hayden Melton and James Noble 'Qualitas Corpus: A Curated Collection of Java Code for Empirical Studies' 2010 Asia Pacific Software Engineering Conference (APSEC2010), pp336–345, December 2010.
 
@@ -46,186 +46,708 @@ Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Ori
 Based on: Michele Lanza, Radu Marinescu, and Stéphane Ducasse. 2005. Object-Oriented Metrics in Practice. Springer-Verlag, Berlin, Heidelberg.
 
 # Downloading Ground Truth
-The Ground Truth can be viewed and downloaded [Here](https://github.com/badsmellagglomerationproject/BadSmellAgglomerationProject/blob/master/agglClassified.txt)
+The Ground Truth can be viewed and downloaded [Here](https://github.com/badsmellagglomerationproject/AggProject/blob/master/agglomerations.csv)
 
 # Cohen's d Results
 
 This section is organized in the following way. First, the positive and negative differences are segragated. It is worth mentioning that for a pair of categories X and Y, the d value for the pair XY is the inverse of the value for the pair YX. 
 For example, for the CBO metric, the pair Heterogeneous and Clean is 0.8383, and the pair Clean and Heterogeneous is 0.8383. 
 
-Furthermore, the positive and negative results are organized by metric. <br>
-Het: Heterogeneous classes<br>
-Clean: Classes without bad smell<br>
-HomFE: Homogeneous Feature Envy<br>
-HomLM: Homogeneous Long Method<br>
-IsolLC: Classes with only one smell, the Large Class<br>
-IsolRB: Classes with only one smell, the Refused Bequest<br>
-IsolLM: Classes with only one smell, the Long Method<br>
-IsolFE: Classes with only one smell, the Feature Envy<br>
-
-## Positive Differences
-### CBO
-HetAndClean;0.8383 <br>
-HetAndHomFE;0.4827<br>
-HetAndHomLM;0.2234<br>
-HetAndIsolFE;0.7577<br>
-HetAndIsolLM;0.2943<br>
-HetAndIsolRB;0.7434<br>
-HomFEAndClean;0.3259<br>
-HomFEAndIsolFE;0.2229<br>
-HomFEAndIsolRB;0.1965<br>
-HomLMAndClean;1.0143<br>
-HomLMAndIsolFE;0.8866<br>
-HomLMAndIsolLM;0.1061<br>
-HomLMAndIsolRB;0.8813<br>
-IsolFEAndClean;0.1764<br>
-IsolLCAndClean;1.1136<br>
-IsolLCAndIsolLM;0.6373<br>
-IsolLCAndIsolRB;1.0343<br>
-IsolLMAndClean;0.9585<br>
-IsolLMAndIsolRB;0.8162<br>
-IsolRBAndClean;0.2425<br>
-
-### WMC
-HetAndClean;1.117<br>
-HetAndHomFE;0.6559<br>
-HetAndHomLM;0.6233<br>
-HetAndIsolFE;1.0236<br>
-HetAndIsolLM;0.9052<br>
-HetAndIsolRB;1.0963<br>
-HomFEAndClean;0.4715<br>
-HomFEAndIsolFE;0.3316<br>
-HomFEAndIsolLM;0.1957<br>
-HomFEAndIsolRB;0.4262<br>
-HomLMAndClean;0.9124<br>
-HomLMAndIsolFE;0.7465<br>
-HomLMAndIsolLM;0.4979<br>
-HomLMAndIsolRB;0.9085<br>
-IsolFEAndClean;0.2964<br>
-IsolFEAndIsolRB;0.209<br>
-IsolLCAndClean;1.2397<br>
-IsolLCAndIsolLM;1.0945<br>
-IsolLCAndIsolRB;1.221<br>
-IsolLMAndClean;0.4488<br>
-IsolLMAndIsolRB;0.3933<br>
-IsolRBAndClean;0.1348<br>
-
-### DIT
-HetAndClean;0.3955<br>
-HetAndHomFE;0.2528<br>
-HetAndHomLM;0.1037<br>
-HetAndIsolFE;0.3329<br>
-HetAndIsolLC;0.255<br>
-HetAndIsolLM;0.0308<br>
-HetAndIsolRB;0.0696<br>
-HomFEAndClean;0.0944<br>
-HomFEAndIsolFE;0.0296<br>
-HomLMAndClean;0.3879<br>
-HomLMAndIsolFE;0.3062<br>
-HomLMAndIsolLC;0.202<br>
-IsolFEAndClean;0.0854<br>
-IsolLCAndClean;0.1364<br>
-IsolLMAndClean;0.4835<br>
-IsolLMAndIsolRB;0.0523<br>
-IsolRBAndClean;0.4482<br>
-
-### RFC
-HetAndClean;1.3022<br>
-HetAndHomFE;0.7621<br>
-HetAndHomLM;0.7833<br>
-HetAndIsolFE;1.0912<br>
-HetAndIsolLM;0.8401<br>
-HetAndIsolRB;1.2588<br>
-HomFEAndClean;0.7698<br>
-HomFEAndIsolFE;0.4225<br>
-HomFEAndIsolLM;0.0099<br>
-HomFEAndIsolRB;0.6967<br>
-HomLMAndClean;1.1527<br>
-HomLMAndIsolFE;0.706<br>
-HomLMAndIsolLM;0.1222<br>
-HomLMAndIsolRB;1.1069<br>
-IsolFEAndClean;0.5076<br>
-IsolFEAndIsolRB;0.3971<br>
-IsolLCAndClean;1.2916<br>
-IsolLCAndIsolLM;0.9573<br>
-IsolLCAndIsolRB;1.2558<br>
-IsolLMAndClean;1.0671<br>
-IsolLMAndIsolRB;1.0144<br>
-IsolRBAndClean;0.1503<br>
-
-### maxNest
-HetAndClean;0.2308<br>
-HetAndHomFE;0.0808<br>
-HetAndHomLM;0.2537<br>
-HetAndIsolFE;0.1736<br>
-HetAndIsolLM;0.361<br>
-HetAndIsolRB;0.3358<br>
-HomFEAndClean;0.1532<br>
-HomFEAndHomLM;0.1808<br>
-HomFEAndIsolFE;0.0978<br>
-HomFEAndIsolLM;0.3027<br>
-HomFEAndIsolRB;0.273<br>
-HomLMAndIsolLM;0.1753<br>
-HomLMAndIsolRB;0.1235<br>
-IsolFEAndClean;0.0415<br>
-IsolFEAndIsolLM;0.2025<br>
-IsolFEAndIsolRB;0.1695<br>
-IsolLCAndClean;0.5257<br>
-IsolLCAndIsolLM;0.622<br>
-IsolLCAndIsolRB;0.6041<br>
-
-## Negatives
-### CBO
-HetAndIsolLC;-0.3126<br>
-HomFEAndHomLM;-0.3868<br>
-HomFEAndIsolLC;-0.7744<br>
-HomFEAndIsolLM;-0.3174<br>
-HomLMAndIsolLC;-0.5709<br>
-IsolFEAndIsolLC;-1.0448<br>
-IsolFEAndIsolLM;-0.8222<br>
-IsolFEAndIsolRB;-0.0562<br>
-
-### WMC
-HetAndIsolLC;-0.3958<br>
-HomFEAndHomLM;-0.1489<br>
-HomFEAndIsolLC;-0.9201<br>
-HomLMAndIsolLC;-0.8982<br>
-IsolFEAndIsolLC;-1.1725<br>
-IsolFEAndIsolLM;-0.22<br>
-
-### DIT
-HomFEAndHomLM;-0.2002<br>
-HomFEAndIsolLC;-0.0228<br>
-HomFEAndIsolLM;-0.2726<br>
-HomFEAndIsolRB;-0.2396<br>
-HomLMAndIsolLM;-0.0979<br>
-HomLMAndIsolRB;-0.0491<br>
-IsolFEAndIsolLC;-0.0625<br>
-IsolFEAndIsolLM;-0.4032<br>
-IsolFEAndIsolRB;-0.3649<br>
-IsolLCAndIsolLM;-0.2857<br>
-IsolLCAndIsolRB;-0.2485<br>
-
-### RFC
-HetAndIsolLC;-0.2992<br>
-HomFEAndHomLM;-0.0751<br>
-HomFEAndIsolLC;-0.9082<br>
-HomLMAndIsolLC;-0.9172<br>
-IsolFEAndIsolLC;-1.1369<br>
-IsolFEAndIsolLM;-0.6023<br>
-
-### maxNest
-HetAndIsolLC;-0.3093<br>
-HomFEAndIsolLC;-0.3873<br>
-HomLMAndClean;-0.0502<br>
-HomLMAndIsolFE;-0.0758<br>
-HomLMAndIsolLC;-0.5399<br>
-IsolFEAndIsolLC;-0.4673<br>
-IsolLMAndClean;-0.2758<br>
-IsolLMAndIsolRB;-0.112<br>
-IsolRBAndClean;-0.2097<br>
+## CBO
 
 
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
 
+</head>
 
+<body>
 
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse:
+ collapse;table-layout:fixed;width:432pt'>
+ <col width=64 span=9 style='width:48pt'>
+ <tr height=20 style='height:15.0pt'>
+  <td class=xl1513443 width=64 style='width:48pt'>Agg.<span
+  style='display:none'>Type</span></td>
+  <td class=xl1513443 width=64 style='width:48pt'>Heteroge<span
+  style='display:none'>neous</span></td>
+  <td class=xl1513443 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousFE</span></td>
+  <td class=xl1513443 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousLM</span></td>
+  <td class=xl1513443 width=64 style='width:48pt'>IsolatedLC</td>
+  <td class=xl1513443 width=64 style='width:48pt'>IsolatedR<span
+  style='display:none'>B</span></td>
+  <td class=xl1513443 width=64 style='width:48pt'>IsolatedFE</td>
+  <td class=xl1513443 width=64 style='width:48pt'>IsolatedL<span
+  style='display:none'>M</span></td>
+  <td class=xl1513443 width=64 style='width:48pt'>Clean</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>Heterogeneous</td>
+  <td class=xl1513443>~</td>
+  <td class=xl1513443>0.483</td>
+  <td class=xl1513443>0.223</td>
+  <td class=xl1513443>-0.313</td>
+  <td class=xl1513443>0.743</td>
+  <td class=xl1513443>0.758</td>
+  <td class=xl1513443>0.294</td>
+  <td class=xl1513443>0.838</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>HomogeneousFE</td>
+  <td class=xl1513443>-0.483</td>
+  <td class=xl1513443>~</td>
+ <td class=xl1513443>-0.387</td>
+  <td class=xl1513443>-0.775</td>
+  <td class=xl1513443>0.196</td>
+  <td class=xl1513443>0.223</td>
+  <td class=xl1513443>-0.317</td>
+  <td class=xl1513443>0.326</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>HomogeneousLM</td>
+  <td class=xl1513443>-0.223</td>
+  <td class=xl1513443>0.387</td>
+  <td class=xl1513443>~</td>
+  <td class=xl1513443>-0.571</td>
+  <td class=xl1513443>0.881</td>
+  <td class=xl1513443>0.887</td>
+  <td class=xl1513443>0.106</td>
+  <td class=xl6313443>1.014</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>IsolatedLC</td>
+  <td class=xl1513443>0.313</td>
+  <td class=xl1513443>0.775</td>
+  <td class=xl1513443>0.571</td>
+  <td class=xl1513443>~</td>
+  <td class=xl6313443>1.034</td>
+  <td class=xl6313443>1.045</td>
+  <td class=xl1513443>0.637</td>
+  <td class=xl6313443>1.114</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>IsolatedRB</td>
+  <td class=xl1513443>-0.743</td>
+  <td class=xl1513443>-0.196</td>
+  <td class=xl1513443>-0.881</td>
+  <td class=xl1513443>-1.034</td>
+  <td class=xl1513443>~</td>
+  <td class=xl1513443>0.056</td>
+  <td class=xl1513443>-0.816</td>
+  <td class=xl1513443>0.243</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>IsolatedFE</td>
+  <td class=xl1513443>-0.758</td>
+  <td class=xl1513443>-0.223</td>
+  <td class=xl1513443>-0.887</td>
+  <td class=xl1513443>-1.045</td>
+  <td class=xl1513443>-0.056</td>
+  <td class=xl1513443>~</td>
+  <td class=xl1513443>-0.822</td>
+  <td class=xl1513443>0.176</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>IsolatedLM</td>
+  <td class=xl1513443>-0.294</td>
+  <td class=xl1513443>0.317</td>
+  <td class=xl1513443>-0.106</td>
+  <td class=xl1513443>-0.637</td>
+  <td class=xl1513443>0.816</td>
+  <td class=xl1513443>0.822</td>
+  <td class=xl1513443>~</td>
+  <td class=xl1513443>0.958</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1513443 style='height:15.0pt'>Clean</td>
+  <td class=xl1513443>-0.838</td>
+  <td class=xl1513443>-0.326</td>
+  <td class=xl1513443>-1.014</td>
+  <td class=xl1513443>-1.114</td>
+  <td class=xl1513443>-0.243</td>
+  <td class=xl1513443>-0.176</td>
+  <td class=xl1513443>-0.958</td>
+  <td class=xl1513443>~</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</div>
+</body>
+
+</html>
+
+## WMC
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+</head>
+
+<body>
+
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse:
+ collapse;table-layout:fixed;width:432pt'>
+ <col width=64 span=9 style='width:48pt'>
+ <tr height=20 style='height:15.0pt'>
+   <td class=xl1515424 width=64 style='width:48pt'>Agg.<span
+  style='display:none'>Type</span></td>
+  <td class=xl1515424 width=64 style='width:48pt'>Heteroge<span
+  style='display:none'>neous</span></td>
+  <td class=xl1515424 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousFE</span></td>
+  <td class=xl1515424 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousLM</span></td>
+  <td class=xl1515424 width=64 style='width:48pt'>IsolatedLC</td>
+  <td class=xl1515424 width=64 style='width:48pt'>IsolatedR<span
+  style='display:none'>B</span></td>
+  <td class=xl1515424 width=64 style='width:48pt'>IsolatedFE</td>
+  <td class=xl1515424 width=64 style='width:48pt'>IsolatedL<span
+  style='display:none'>M</span></td>
+  <td class=xl1515424 width=64 style='width:48pt'>Clean</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>Heterogeneous</td>
+  <td class=xl1515242>~</td>
+  <td class=xl1515424>0.656</td>
+  <td class=xl1515424>0.623</td>
+  <td class=xl1515424>-0.396</td>
+  <td class=xl6315424>1.096</td>
+  <td class=xl6315424>1.024</td>
+  <td class=xl1515424>0.905</td>
+  <td class=xl6315424>1.117</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>HomogeneousFE</td>
+  <td class=xl1515424>-0.656</td>
+  <td class=xl1515424>~</td>
+  <td class=xl1515424>-0.149</td>
+  <td class=xl1515424>-0.920</td>
+  <td class=xl1515424>0.426</td>
+  <td class=xl1515424>0.332</td>
+  <td class=xl1515424>0.196</td>
+  <td class=xl1515424>0.471</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>HomogeneousLM</td>
+  <td class=xl1515424>-0.623</td>
+  <td class=xl1515424>0.149</td>
+  <td class=xl1515424>~</td>
+  <td class=xl1515424>0.898</td>
+  <td class=xl1515424>0.909</td>
+  <td class=xl1515424>0.747</td>
+  <td class=xl1515424>0.498</td>
+  <td class=xl1515424>0.912</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>IsolatedLC</td>
+  <td class=xl1515424>0.396</td>
+  <td class=xl1515424>0.920</td>
+  <td class=xl1515424>0.898</td>
+  <td class=xl1515424>~</td>
+  <td class=xl6315424>1.221</td>
+  <td class=xl6315424>1.173</td>
+  <td class=xl6315424>1.094</td>
+  <td class=xl6315424>1.240</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>IsolatedRB</td>
+  <td class=xl1515424>-1.096</td>
+  <td class=xl1515424>-0.426</td>
+  <td class=xl1515424>-0.909</td>
+  <td class=xl1515424>-1.221</td>
+  <td class=xl1515424>~</td>
+  <td class=xl1515424>-0.209</td>
+  <td class=xl1515424>-0.393</td>
+  <td class=xl1515424>0.135</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>IsolatedFE</td>
+  <td class=xl1515424>-1.024</td>
+  <td class=xl1515424>-0.332</td>
+  <td class=xl1515424>-0.747</td>
+  <td class=xl1515424>-1.173</td>
+  <td class=xl1515424>0.209</td>
+  <td class=xl1515424>~</td>
+  <td class=xl1515424>-0.220</td>
+  <td class=xl1515424>0.296</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>IsolatedLM</td>
+  <td class=xl1515424>-0.905</td>
+  <td class=xl1515424>-0.196</td>
+  <td class=xl1515424>-0.498</td>
+  <td class=xl1515424>-1.094</td>
+  <td class=xl1515424>0.393</td>
+  <td class=xl1515424>0.220</td>
+  <td class=xl1515424>~</td>
+  <td class=xl1515424>0.449</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1515424 style='height:15.0pt'>Clean</td>
+  <td class=xl1515424>-1.117</td>
+  <td class=xl1515424>-0.471</td>
+  <td class=xl1515424>-0.912</td>
+  <td class=xl1515424>-1.240</td>
+  <td class=xl1515424>-0.135</td>
+  <td class=xl1515424>-0.296</td>
+  <td class=xl1515424>-0.449
+</td>
+  <td class=xl1515424>~</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</div>
+
+</body>
+
+</html>
+
+## DIT
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+</head>
+
+<body>
+
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse:
+ collapse;table-layout:fixed;width:432pt'>
+ <col width=64 span=9 style='width:48pt'>
+ <tr height=20 style='height:15.0pt'>
+  <td class=xl1516558 width=64 style='width:48pt'>Att.<span
+  style='display:none'>Type</span></td>  
+  <td class=xl1516558 width=64 style='width:48pt'>Heteroge<span
+  style='display:none'>neous</span></td>
+  <td class=xl1516558 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousFE</span></td>
+  <td class=xl1516558 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousLM</span></td>
+  <td class=xl1516558 width=64 style='width:48pt'>IsolatedLC</td>
+  <td class=xl1516558 width=64 style='width:48pt'>IsolatedR<span
+  style='display:none'>B</span></td>
+  <td class=xl1516558 width=64 style='width:48pt'>IsolatedFE</td>
+  <td class=xl1516558 width=64 style='width:48pt'>IsolatedL<span
+  style='display:none'>M</span></td>
+  <td class=xl1516558 width=64 style='width:48pt'>Clean</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>Heterogeneous</td>
+  <td class=x1516558>~</td>
+  <td class=xl1516558>0.253</td>
+  <td class=xl1516558>0.104</td>
+  <td class=xl1516558>0.255</td>
+  <td class=xl1516558>0.070</td>
+  <td class=xl1516558>0.333</td>
+  <td class=xl1516558>0.031</td>
+  <td class=xl1516558>0.396</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>HomogeneousFE</td>
+  <td class=xl1516558>-0.253</td>
+  <td class=xl1516558>~</td>
+  <td class=xl1516558>-0.200</td>
+  <td class=xl1516558>-0.023</td>
+  <td class=xl1516558>-0.240</td>
+  <td class=xl1516558>0.030</td>
+  <td class=xl1516558>-0.273</td>
+  <td class=xl1516558>0.094</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>HomogeneousLM</td>
+  <td class=xl1516558>-0.104</td>
+  <td class=xl1516558>0.200</td>
+  <td class=xl1516558>~</td>
+  <td class=xl1516558>0.202</td>
+  <td class=xl1516558>-0.049</td>
+  <td class=xl1516558>0.306</td>
+  <td class=xl1516558>-0.098</td>
+  <td class=xl1516558>0.388</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>IsolatedLC</td>
+  <td class=cl1516558>-0.255</td>
+  <td class=xl1516558>0.023</td>
+  <td class=xl1516558>-0.202</td>
+  <td class=xl1516558>~</td>
+  <td class=xl1516558>-0.249</td>
+  <td class=xl1516558>0.063</td>
+  <td class=xl1516558>-0.286</td>
+  <td class=xl1516558>0.136</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>IsolatedRB</td>
+  <td class=xl1516558>-0.070</td>
+  <td class=xl1516558>0.240</td>
+  <td class=xl1516558>0.049</td>
+  <td class=xl1516558>0.249</td>
+  <td class=xl1516558>~</td>
+  <td class=xl1516558>0.365</td>
+  <td class=xl1516558>-0.052</td>
+  <td class=xl1516558>0.448</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>IsolatedFE</td>
+  <td class=xl1516558>-0.333</td>
+  <td class=xl1516558>-0.030</td>
+  <td class=xl1516558>-0.306</td>
+  <td class=xl1516558>-0.063</td>
+  <td class=xl1516558>-0.365</td>
+  <td class=xl1516558>~</td>
+  <td class=xl1516558>-0.403</td>
+  <td class=xl1516558>0.085</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>IsolatedLM</td>
+  <td class=xl1516558>-0.031</td>
+  <td class=xl1516558>0.273</td>
+  <td class=xl1516558>0.098</td>
+  <td class=xl1516558>0.286</td>
+  <td class=xl1516558>0.052</td>
+  <td class=xl1516558>0.403</td>
+  <td class=xl1516558>~</td>
+  <td class=xl1516558>0.484</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1516558 style='height:15.0pt'>Clean</td>
+  <td class=xl1516558>-0.396</td>
+  <td class=xl1516558>-0.094</td>
+  <td class=xl1516558>-0.388</td>
+  <td class=xl1516558>-0.136</td>
+  <td class=xl1516558>-0.448</td>
+  <td class=xl1516558>-0.085</td>
+  <td class=xl1516558>-0.484</td>
+  <td class=xl1516558>~</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</div>
+
+</body>
+
+</html>
+
+## RFC
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+</head>
+
+<body>
+
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse:
+ collapse;table-layout:fixed;width:432pt'>
+ <col width=64 span=9 style='width:48pt'>
+ <tr height=20 style='height:15.0pt'>
+  <td class=xl1517341 width=64 style='width:48pt'>Agg.<span
+  style='display:none'>Type</span></td>
+  <td class=xl1517341 width=64 style='width:48pt'>Heteroge<span
+  style='display:none'>neous</span></td>
+  <td class=xl1517341 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousFE</span></td>
+  <td class=xl1517341 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousLM</span></td>
+  <td class=xl1517341 width=64 style='width:48pt'>IsolatedLC</td>
+  <td class=xl1517341 width=64 style='width:48pt'>IsolatedR<span
+  style='display:none'>B</span></td>
+  <td class=xl1517341 width=64 style='width:48pt'>IsolatedFE</td>
+  <td class=xl1517341 width=64 style='width:48pt'>IsolatedL<span
+  style='display:none'>M</span></td>
+  <td class=xl1517341 width=64 style='width:48pt'>Clean</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>Heterogeneous</td>
+  <td class=xl1517341>~</td>
+  <td class=xl1517341>0.762</td>
+  <td class=xl1517341>0.783</td>
+  <td class=xl1517341>-0.299</td>
+  <td class=xl6317341>1.259</td>
+  <td class=xl6317341>1.091</td>
+  <td class=xl1517341>0.840</td>
+  <td class=xl6317341>1.302</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>HomogeneousFE</td>
+  <td class=xl1517341>-0.762</td>
+  <td class=xl1517341>~</td>
+  <td class=xl1517341>-0.075</td>
+  <td class=xl1517341>-0.908</td>
+  <td class=xl1517341>0.697</td>
+  <td class=xl1517341>0.423</td>
+  <td class=xl1517341>0.010</td>
+  <td class=xl1517341>0.770</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>HomogeneousLM</td>
+  <td class=xl1517341>-0.783</td>
+  <td class=xl1517341>0.075</td>
+  <td class=xl1517341>~</td>
+  <td class=xl1517341>-0.917</td>
+  <td class=xl6317341>1.107</td>
+  <td class=xl1517341>0.706</td>
+  <td class=xl1517341>0.122</td>
+  <td class=xl6317341>1.153</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedLC</td>
+  <td class=xl1517341>0.299</td>
+  <td class=xl1517341>0.908</td>
+  <td class=xl1517341>0.917</td>
+  <td class=xl1517341>~</td>
+  <td class=xl6317341>1.256</td>
+  <td class=xl6317341>1.137</td>
+  <td class=xl1517341>0.957</td>
+  <td class=xl6317341>1.292</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedRB</td>
+  <td class=xl1517341>-1.259</td>
+  <td class=xl1517341>-0.697</td>
+  <td class=xl1517341>-1.107</td>
+  <td class=xl1517341>-1.256</td>
+  <td class=xl1517341>~</td>
+  <td class=xl1517341>-0.397</td>
+  <td class=xl1517341>-1.014</td>
+  <td class=xl1517341>0.150</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedFE</td>
+  <td class=xl1517341>-1.091</td>
+  <td class=xl1517341>-0.422</td>
+  <td class=xl1517341>-0.706</td>
+  <td class=xl1517341>-1.137</td>
+  <td class=xl1517341>0.397</td>
+  <td class=xl1517341>~</td>
+  <td class=xl1517341>0.602</td>
+  <td class=xl1517341>0.508</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>IsolatedLM</td>
+  <td class=xl1517341>-0.840</td>
+  <td class=xl1517341>-0.010</td>
+  <td class=xl1517341>-0.122</td>
+  <td class=xl1517341>-0.957</td>
+  <td class=xl6317341>1.014</td>
+  <td class=xl1517341>0.602</td>
+  <td class=xl1517341>~</td>
+  <td class=xl6317341>1.067</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1517341 style='height:15.0pt'>Clean</td>
+  <td class=xl1517341>-1.302</td>
+  <td class=xl1517341>-0.770</td>
+  <td class=xl1517341>-1.153</td>
+  <td class=xl1517341>-1.292</td>
+  <td class=xl1517341>-0.150</td>
+  <td class=xl1517341>-0.508</td>
+  <td class=xl1517341>-1.067</td>
+  <td class=xl1517341>~</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</div>
+
+</body>
+
+</html>
+
+## maxNest
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+</head>
+
+<body>
+
+<table border=0 cellpadding=0 cellspacing=0 width=653 style='border-collapse:
+ collapse;table-layout:fixed;width:490pt'>
+ <col width=141 style='mso-width-source:userset;mso-width-alt:5156;width:106pt'>
+ <col width=64 span=8 style='width:48pt'>
+ <tr height=20 style='height:15.0pt'>
+  <td class=xl1518230 width=64 style='width:48pt'>Agg.<span
+  style='display:none'>Type</span></td>
+  <td class=xl1518230 width=64 style='width:48pt'>Heteroge<span
+  style='display:none'>neous</span></td>
+  <td class=xl1518230 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousFE</span></td>
+  <td class=xl1518230 width=64 style='width:48pt'>Homogen<span
+  style='display:none'>eousLM</span></td>
+  <td class=xl1518230 width=64 style='width:48pt'>IsolatedLC</td>
+  <td class=xl1518230 width=64 style='width:48pt'>IsolatedR<span
+  style='display:none'>B</span></td>
+  <td class=xl1518230 width=64 style='width:48pt'>IsolatedFE</td>
+  <td class=xl1518230 width=64 style='width:48pt'>IsolatedL<span
+  style='display:none'>M</span></td>
+  <td class=xl1518230 width=64 style='width:48pt'>Clean</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>Heterogeneous</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>0.081</td>
+  <td class=xl1518230>0.254</td>
+  <td class=xl1518230>-0.309</td>
+  <td class=xl1518230>0.336</td>
+  <td class=xl1518230>0.174</td>
+  <td class=xl1518230>0.361</td>
+  <td class=xl1518230>0.231</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>HomogeneousFE</td>
+  <td class=xl1518230>-0.081</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>0.181</td>
+  <td class=xl1518230>-0.387</td>
+  <td class=xl1518230>0.273</td>
+  <td class=xl1518230>0.098</td>
+  <td class=xl1518230>0.303</td>
+  <td class=xl1518230>0.153</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>HomogeneousLM</td>
+  <td class=xl1518230>-0.254</td>
+  <td class=xl1518230>-0.181</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>-0.540</td>
+  <td class=xl1518230>0.123</td>
+  <td class=xl1518230>-0.076</td>
+  <td class=xl1518230>0.175</td>
+  <td class=xl1518230>-0.050</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedLC</td>
+  <td class=xl1518230>0.309</td>
+  <td class=xl1518230>0.387</td>
+  <td class=xl1518230>0.540</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>0.604</td>
+  <td class=xl1518230>0.467</td>
+  <td class=xl1518230>0.622</td>
+  <td class=xl1518230>0.526</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedRB</td>
+  <td class=xl1518230>-0.336</td>
+  <td class=xl1518230>-0.273</td>
+  <td class=xl1518230>-0.123</td>
+  <td class=xl1518230>-0.604</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>-0.169</td>
+  <td class=xl1518230>0.112</td>
+  <td class=xl1518230>-0.21</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedFE</td>
+  <td class=xl1518230>-0.174</td>
+  <td class=xl1518230>-0.098</td>
+  <td class=xl1518230>0.076</td>
+  <td class=xl1518230>-0.467</td>
+  <td class=xl1518230>0.169</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>0.202</td>
+  <td class=xl1518230>0.041</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>IsolatedLM</td>
+  <td class=xl1518230>-0.361</td>
+  <td class=xl1518230>-0.303</td>
+  <td class=xl1518230>-0.175</td>
+  <td class=xl1518230>-0.622</td>
+  <td class=xl1518230>-0.112</td>
+  <td class=xl1518230>-0.202</td>
+  <td class=xl1518230>~</td>
+  <td class=xl1518230>-0.276</td>
+ </tr>
+ <tr height=20 style='height:15.0pt'>
+  <td height=20 class=xl1518230 style='height:15.0pt'>Clean</td>
+  <td class=xl1518230>-0.231</td>
+  <td class=xl1518230>-0.153</td>
+  <td class=xl1518230>0.050</td>
+  <td class=xl1518230>-0.526</td>
+  <td class=xl1518230>0.21</td>
+  <td class=xl1518230>-0.041</td>
+  <td class=xl1518230>0.276</td>
+  <td class=xl1518230>~</td>
+ </tr>
+ <![if supportMisalignedColumns]>
+ <tr height=0 style='display:none'>
+  <td width=141 style='width:106pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+  <td width=64 style='width:48pt'></td>
+ </tr>
+ <![endif]>
+</table>
+
+</div>
+
+</body>
+
+</html>
