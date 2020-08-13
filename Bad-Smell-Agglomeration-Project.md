@@ -9,6 +9,66 @@ The first column of the table presents the system name and its respective versio
 
 Ewan Tempero, Craig Anslow, Jens Dietrich, Ted Han, Jing Li, Markus Lumpe, Hayden Melton and James Noble 'Qualitas Corpus: A Curated Collection of Java Code for Empirical Studies' 2010 Asia Pacific Software Engineering Conference (APSEC2010), pp336–345, December 2010.
 
+# Association Rules R Script
+The R Script to generate the association rules can be downloaded [here](https://github.com/badsmellagglomerationproject/AggProject/blob/master/associationRulesGeneration.R)
+
+
+## Obtained Metrics
+
+
+<body>
+
+<table border=0 cellpadding=0 cellspacing=0 width=576 style='border-collapse: collapse;table-layout:fixed;width:600pt'>
+ <col width=90 span=13 style='width:48pt'>
+  <tr height=20 style='height:15.0pt'>
+    <th width="50%">Rule</th>
+    <th>Odds Ratio</th> 
+    <th>Leverage</th>
+    <th>Certainty</th>
+    <th>Doc</th>
+    <th>Kappa</th>
+    <th>Mutual Information</th>
+  </tr>
+   <tr height=20 style='height:15.0pt'>
+    <td width="50%">LC, LM -> FE</td>
+    <td>2.131</td>
+    <td>0.101</td>
+    <td>0.345</td>
+    <td>0.181</td>
+    <td>0.042</td>
+    <td>0.017</td>
+  </tr>
+  <tr height=20 style='height:15.0pt'>
+    <td width="50%">RB, LM -> FE</td>
+    <td>1.587</td>
+    <td>0.008</td>
+    <td>0.213</td>
+    <td>0.113</td>
+    <td>0.032</td>
+    <td>0.007</td>
+  </tr>
+   <tr height=20 style='height:15.0pt'>
+    <td width="50%">LC, RB -> FE</td>
+    <td>3.262</td>
+    <td>0.020</td>
+    <td>0.503</td>
+    <td>0.269</td>
+    <td>0.080</td>
+    <td>0.040</td>
+  </tr>
+  <tr height=20 style='height:15.0pt'>
+  <td width="50%">LC, LM, RB -> FE </td>
+    <td>2.736</td>
+    <td>0.007</td>
+    <td>0.457</td>
+    <td>0.232</td>
+    <td>0.029</td>
+    <td>0.025</td>
+  </tr>
+</table>
+</body>
+
+
 # Ground Truth Evaluation Questions
 
 These questions are organized by the level of granularity. An instance may be of the class level or the method level. The questions are further organized by the bad smell that it address. In front of each question is the expected result to consider the instance as containing the evaluated smell. It is worth mentioning that each evaluator answered six questions for each instance evaluated, mitigating the bias of knowing which bad smell he/she is evaluating.
