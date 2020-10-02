@@ -112,7 +112,7 @@ The Ground Truth can be viewed and downloaded [Here](https://github.com/badsmell
 # Cohen's d Results
 
 This section is organized in the following way. For each evaluated metric, we present one table containing the original d values calculated, without taking its module. It is worth mentioning that for a pair of categories X and Y, the d value for the pair XY is the inverse of the value for the pair YX. 
-For example, for the CBO metric, the pair Heterogeneous and Clean is 0.8322, and the pair Clean and Heterogeneous is 0.8322. This can be interpreted as Heterogeneous classes having a statistical higher mean than Clean classes.
+For example, for the CBO metric, the pair Heterogeneous and Clean is 0.8322, and the pair Clean and Heterogeneous is -0.8322. This can be interpreted as Heterogeneous classes having a statistical higher mean than Clean classes.
 
 ## CBO
 
